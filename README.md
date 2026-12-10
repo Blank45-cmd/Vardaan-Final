@@ -1,1 +1,2 @@
 # Vardaan-Final
+Project Vardan (Phase-01 Live MVP: https://vardan-phase-01.onrender.com/): A dynamic Life Cycle Assessment (LCA) and carbon-emission modeling web engine built using Python and machine learning ensembles ($R^2 \approx 0.955$, $\text{MAE} = 1.47\text{ kg CO}_2\text{e/kg}$). Trained on 259 civil engineering materials, it compares traditional versus green material alternatives and runs 100-year environmental trajectory simulations incorporating transportation emissions, annual temperature rise, sea-level rise, and green grid adoption.
